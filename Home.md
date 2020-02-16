@@ -1,1 +1,1 @@
-# GitHub Demo' Wiki!
+GitHub demo' wiki!
